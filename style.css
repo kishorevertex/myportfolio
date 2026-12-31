@@ -63,3 +63,28 @@ html{scroll-padding-top:82px}body{background:var(--bg);color:var(--ink);font-fam
   .hero .actions{flex-direction:column;align-items:flex-start}
   .mobile-portrait{width:215px;height:215px}
 }
+
+
+/* Project links and machine learning artwork */
+.project-grid { align-items: stretch; }
+.project-card { display: flex; flex-direction: column; }
+.project-info { display: flex; flex: 1; flex-direction: column; align-items: flex-start; }
+.project-info .tags { margin-bottom: 16px; }
+.project-link, .project-note a {
+  color: var(--gold2);
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+.project-link { margin-top: auto; font-size: 14px; font-weight: 700; }
+.project-link:hover, .project-note a:hover { color: #fff1c5; }
+.project-link:focus-visible, .project-note a:focus-visible { outline: 2px solid #ffdfa3; outline-offset: 4px; }
+.ml-regression { background: radial-gradient(circle at 28% 15%, #a98852, #51412b 45%, #17140f 85%); }
+.ml-classification { background: radial-gradient(circle at 70% 20%, #9e7950, #463222 48%, #12120e 85%); }
+.ml-classification .fake-card { transform: rotate(5deg); }
+.skill-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+@media (max-width: 900px) { .skill-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 650px) {
+  .skill-grid { grid-template-columns: 1fr; }
+  .project-art .fake-card { font-size: 20px; }
+  .project-art .fake-card strong { font-size: 25px; }
+}

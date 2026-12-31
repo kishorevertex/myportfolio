@@ -1,25 +1,19 @@
-KISHORE T — FINAL LUXURY PORTFOLIO
+KISHORE T — AI & ML ENGINEER PORTFOLIO
+
+A responsive portfolio showcasing machine learning notebooks and Python full-stack applications.
 
 FILES
-index.html    Website HTML
-style.css     Black/gold design, mobile layout, animations
-script.js     Navigation, particles, scroll effects
-portrait.webp Final polished portrait with gold halo
+index.html    Portfolio content and project links
+style.css     Black and gold design, responsive layout and motion styles
+script.js     Navigation, particles and scroll effects
+portrait.webp Portfolio portrait
 
-RUN ON WINDOWS / VS CODE
-1. Extract the ZIP file.
-2. Open the extracted Kishore_Final_Luxury_Portfolio folder in VS Code.
-3. Open index.html using the Live Server extension or double-click index.html.
-4. Internet is only needed to load the optional Google web fonts; the core site works offline.
+RUN LOCALLY
+Open index.html in a browser, or serve the folder with a local static web server.
+The optional Google Fonts load when an internet connection is available.
 
-REPLACE OLD SITE
-1. Back up your old portfolio folder first.
-2. Copy all four site files into that folder, replacing index.html, style.css, and script.js.
-3. Keep portrait.webp in the SAME folder as index.html.
-4. Hard refresh in your browser (Ctrl+Shift+R).
+PUBLISH
+GitHub Pages serves the site from the main branch. Keep the four site files together in the repository root.
 
-BEFORE PUBLISHING
-- Add a real resume PDF and edit the resume button link (if desired).
-- Add project source/demo URLs after you have published them.
-- Check your visible contact details in index.html.
-- The portrait is AI-stylized from your photo, not an unmodified camera photograph.
+PROJECTS
+House Price Regression and Weather Classification link to their notebook repositories. FormaFit Studio links to its source code. BillSplit has no public source link listed.
